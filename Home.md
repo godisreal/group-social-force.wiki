@@ -11,4 +11,4 @@ The model aims at investigating protypes of pedestrian behavior in a general sen
 
 The fundamental idea is demonstrated as below. 
 
-https://github.com/godisreal/Many-Particle-System/blob/master/FigNew.PNG
+![](https://github.com/godisreal/Many-Particle-System/blob/master/FigNew.PNG)
