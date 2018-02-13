@@ -1,11 +1,11 @@
-Welcome to the Many-Particle-System wiki!
+Welcome to the Multi-Agent-System wiki!
 
-The theoretical model was introduced in the following paper.  
+Part of the theoretical model was introduced in the following paper.  
 
 P. Wang, Understanding Social Force Model in Psychological Principle of Collective Behavior, arXiv:1605.05146v6, 2017.
 
 The model aims at investigating protypes of pedestrian behavior in a general sense.  The current version of model especially contributes to simulating the crowd behavior in evacuation scenarios.  
-- Grouping and Self-organizing dynamics
+- Grouping Behavior
 - Leaders and Followers
 - Rescue and Assistance
 
