@@ -7,7 +7,6 @@ P. Wang, Understanding Social Force Model in Psychological Principle of Collecti
 The model aims at investigating protypes of pedestrian behavior in a general sense.  The current version of model especially contributes to simulating the crowd behavior in evacuation scenarios.  
 - Grouping Behavior
 - Leaders and Followers
-- Rescue and Assistance
 
 The fundamental idea is demonstrated as below. 
 
