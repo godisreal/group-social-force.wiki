@@ -1,0 +1,1 @@
+The grouping dynamics is tested in FDS+Evac
