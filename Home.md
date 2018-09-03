@@ -12,6 +12,6 @@ The model aims at investigating protypes of pedestrian behavior in a general sen
 - Herding Effect
 - Hazard and Evacuee Interaction
 
-The fundamental idea is demonstrated as below. 
+The fundamental idea is demonstrated as below, where the cognition and behavior of individuals are summarized in a closed-loop process.  
 
 ![](https://github.com/godisreal/Many-Particle-System/blob/master/FigNew.PNG)
