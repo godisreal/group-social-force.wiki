@@ -6,4 +6,3 @@ As hazard propagates towards people, people normally desire moving faster to esc
 
 The direction of v0 is commonly pointing to the place where the hazard level decreases, but it also depends on the high-level decision making process such as exit choice in egress.  
 
-![](https://github.com/godisreal/group-social-force/blob/master/fig/Ex2017_0075.png)
